@@ -1,17 +1,17 @@
 class AtlassianCli < Formula
   desc "Unified AI-native CLI for Atlassian (Jira + Confluence + Bitbucket)"
   homepage "https://github.com/infinitezerone/atlassian-cli"
-  version "0.6.1"
+  version "0.6.2"
   license "MIT"
 
   on_macos do
     url "https://github.com/infinitezerone/atlassian-cli/releases/download/v#{version}/atlassian-cli-aarch64-apple-darwin.tar.gz"
-    sha256 "f19434d140fd69f94f36ddccff5ca64da5a9b6a0ac8de211cf2381a827259808"
+    sha256 "e7ddcaa4a252249c4397c3a4a4009950395b213e3664c9e82ccc09de6298c081"
   end
 
   on_linux do
     url "https://github.com/infinitezerone/atlassian-cli/releases/download/v#{version}/atlassian-cli-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "c81874936d422524cbc2b9f60c2863226a154b8b81cc19f5b704be772f5675cf"
+    sha256 "400823ad4d35417a7016f57a44288e8920b290a339a58c6e730d2472d39f672f"
   end
 
   def install
